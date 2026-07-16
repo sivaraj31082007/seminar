@@ -1,0 +1,504 @@
+<html>
+<head>
+<title>siva-presentation-Searching Technique</title>
+<style>
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f6f9;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* Main Title */
+h1{
+    background: #2c3e50;
+    color: white;
+    padding: 15px;
+    border-radius: 6px;
+}
+
+/* Section headings */
+h2{
+    color: #2c3e50;
+    border-bottom: 3px solid #3498db;
+    padding-bottom: 5px;
+}
+
+h3{
+    color:#34495e;
+}
+
+/* Lists */
+ul,ol{
+    background:white;
+    padding:20px;
+    margin:20px auto;
+    width:80%;
+    border-radius:8px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Paragraph */
+p{
+    width:80%;
+    margin:auto;
+    background:white;
+    padding:20px;
+    border-radius:8px;
+    box-shadow:0 0 8px rgba(0,0,0,0.1);
+}
+
+/* Links */
+a{
+    color:#2980b9;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+a:hover{
+    color:#e74c3c;
+    text-decoration:underline;
+}
+
+/* Code section */
+pre{
+    background:#272822;
+    color:#f8f8f2;
+    padding:15px;
+    border-radius:6px;
+    overflow:auto;
+}
+
+/* Highlight */
+mark{
+    background:yellow;
+    padding:3px;
+}
+
+hr{
+    border:0;
+    height:3px;
+    background:#3498db;
+    width:80%;
+}
+
+footer{
+text-align:center;
+background:#2c3e50;
+color:black;
+padding:25px;
+font-size:16px;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1 id="home" align="center"><b><u>Searching Technique</u></b></h1>
+<h5>
+<ul>
+<li>Searching means to find whether a particular value is present in an array or not.</li>
+<li>If the value is present in the array, then searching is said to be successful and the searching process gives the location of that value in the array.</li>
+<li>However, if the value is not present in the array, the searching process displays an appropriate message and in this case searching is said to be unsuccessful.</li>
+</ul>
+<center><img src="search types.webp" align="center" width="45%" hieght="40%"><center>
+
+</h5>
+
+<hr>
+
+<h3 align="center">There are two popular methods for searching the array elements:
+<br><a href="#linear">1.linear search</a>
+<br><a href="#binary">2.binary search</a>
+<br><a href="#differ">Difference between linear search and binary search</a>
+</h3>
+<!-- above code is home page-->
+
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+<!-- This code is go to linear page-->
+
+<h2 id="linear" align="center">1.linear search</h2>
+<ul>
+<li><a href="#intro">Introduction</a>
+<li><a href="#eg">Example</a>
+<li><a href="#Algorithm">Algorithm</a>
+<li><a href="#program">Program for linear search</a>
+<li><a href="#structureprogram">Structure inside Program</a>
+<li><a href="#time">Time Complexity</a>
+<br><br>
+<a href="#home">Go back to home page</a>
+</ul>
+
+
+
+
+<!-- here is introduction link came-->
+<br><br><br><br><br><br><br><br>
+<h1 id="intro" align="center"><b><u>Introduction of linear search</u></b></h1>
+  <ul>
+	<li>Linear search also called as sequential search.</li>
+	<li>It is a very simple method used for searching an array for a particular value.</li>
+	<li>It works by comparing the value to be searched with every element of the array one by one in a sequence until a match is found.</li>
+	<li>Linear search is mostly used to search an unordered list of elements (array in which data elements are not sorted).</li>
+  </ul>
+<a href="#linear">Go back to home page</a>
+
+<!-- here is example link came-->
+
+<br><br><br><br><br><br><br><br>
+<h1 id="eg" align="center"><b><u>Example</u></b></h1>
+<br><center><img src="example.png"  width="40%" hieght="35%"></center>
+<br><br><br><br><br><br><br><br>
+
+<p style="font-size:25px;">
+<br><b>Step 1: </b>We start with an array of random value is 11.
+<br>[ 12, 8, 9, 11, 5, 11]
+<br><b>Step 2: </b>We look at the first value in the array, is it equal to 11?
+<br>[<mark> 12</mark>, 8, 9, 11, 5, 11]
+<br><b>Step 3: </b>We move on to the next value at index 1, and compare it to 11 to see if it is equal.
+<br>[ 12,<mark> 8</mark>, 9, 11, 5, 11]
+<br><b>Step 4: </b>We check the next value at index 2.
+<br>[ 12, 8, <mark>9</mark>, 11, 5, 11]
+<br><b>Step 5:</b> We move on to the next value at index 3. Is it equal to 11?
+<br>[ 12, 8, 9, <mark>11</mark>, 5, 11]
+<br>
+<br>We have found it!
+<br>
+<b>Value 11 is found at index 3.</b>
+<br>
+Returning index position 3.
+<br>
+Linear Search is finished.
+</p>
+
+<a href="#linear">Go back to home page</a>
+
+
+<!-- here is Algorithm link came-->
+<br><br><br><br><br><br><br><br>
+<h1 id="Algorithm" align="center"><b><u>Algorithm</u></b></h1>
+<h3>The algorithm for linear search is relatively simple. The procedure starts at the very first index of the input array to be searched.</h3>
+<p>
+<br><b>Step 1:</b>  Start from the 0th index of the input array, compare the key value with the value present in the 0th index.
+<br><b>Step 2 :</b> If the value matches with the key, return the position at which the value was found.
+<br><b>Step 3:</b>  If the value does not match with the key, compare the next element in the array.
+<br><b>Step 4 :</b> Repeat Step 3 until there is a match found. Return the position at which the match was found.
+<br><b>Step 5 :</b> If it is an unsuccessful search, print that the element is not present in the array and exit the program.
+</p>
+
+<a href="#linear">Go back to home page</a>
+
+<!-- here is program link came-->
+<br><br><br><br><br><br><br><br><br><br><br><br>
+<h1 id="program" align="center"><b><u>Program for linear search</u></b></h1>
+<p><h2><b>
+<pre>
+array=[]
+n=int(input("Enter a size of value:"))
+
+for i in range(n):
+	array.append(int(input("Enter a number:")))
+print("Given array is ",array)
+
+
+key=int(input("Element to be find :"))
+
+for i in range(len(array)):
+	if key==array[i]:
+		print("Element is found at postion ",i+1)
+		break
+else:
+	print("Not found at a given array")    
+
+</pre></b></h2>
+<a href="#linear">Go back to home page</a>
+
+<!-- here is structure program link came-->
+<br><br><br><br><br><br><br><br><br><br><br><br>
+<h1 id="structureprogram" align="center"><b><u>Structure works inside a program for linear search</u></b></h1>
+<pre>
+Python 3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)] on win32
+Enter "help" below or click "Help" above for more information.
+>>> 
+= RESTART: D:\sivaraj\BSC 2nd sem\PARTICAL\Practical - Data Structure and Algorithms\linear search steps.py
+Enter a size of value:10
+Enter a number:1
+Enter a number:2
+Enter a number:3
+Enter a number:4
+Enter a number:5
+Enter a number:6
+Enter a number:7
+Enter a number:8
+Enter a number:9
+Enter a number:10
+Given array is  [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+
+Element to be find :6
+
+comparing given key 6 with 1 have index value is 0
+comparing given key 6 with 2 have index value is 1
+comparing given key 6 with 3 have index value is 2
+comparing given key 6 with 4 have index value is 3
+comparing given key 6 with 5 have index value is 4
+comparing given key 6 with 6 have index value is 5
+Compared element is matched 
+Element is found at postion  6
+</pre>
+<a href="#linear">Go back to home page</a>
+
+
+<!-- here is Implementation link came-->
+<!--<br><br><br><br><br><br><br><br>
+<h1 id="Implementation" align="center"><b><u>Implementation</u></b></h1>
+<br>
+<b>To implement the Linear Search algorithm we need:</b>
+<ol>
+<li>An array with values to search through.</li>
+<li>A target value to search for.</li>
+<li>A loop that goes through the array from start to end.</li>
+<li>An if-statement that compares the current value with the target value, and returns the current index if the target value is found.</li>
+<li>After the loop, return -1, because at this point we know the target value has not been found.</li>
+</ol>
+
+<p>
+<b><h4>Example:</h4></b><br>
+<b><pre>def linearSearch(arr, targetVal):</pre>
+<pre><pre>	for i in range(len(arr)):</pre></pre>
+<pre><pre><pre>		 if arr[i] == targetVal:</pre></pre></pre>
+<pre><pre><pre>		return i</pre></pre></pre>
+<pre><pre>	return -1</pre></pre>
+<br>arr = [3, 7, 2, 9, 5]
+<br>targetVal = 9
+<br>result = linearSearch(arr, targetVal)
+<br>if result != -1:
+<pre>	print("Value",targetVal,"found at index",result)</pre>
+else:
+<pre>	print("Value",targetVal,"not found")</pre>
+</b>
+</p>
+<a href="#linear">Go back to home page</a>
+-->
+
+<!-- here is Time Complexity link came-->
+
+<br><br><br><br><br><br><br><br>
+<h1 id="time" align="center"><b><u>Time Complexity</u></b></h1>
+<ul>
+<li>If Linear Search runs and finds the target value as the first array value in an array with 
+n values, only one compare is needed.</li>
+<li>But if Linear Search runs through the whole array of  n values, without finding the target value, n compares are needed.</li>
+<li>This means that time complexity for Linear Search is: <b>O(n)</b></li>
+<li>Best case:<b>O(1)</b></li>
+<li>Average case:<b>O(n)</b></li>
+<li>Worst case:<b>O(n)</b></li>
+</ul>
+<a href="#linear">Go back to home page</a>
+
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+<!-- This code is go to binary page-->
+
+<h2 id="binary" align="center">2.Binary search</h2>
+<ul>
+<li><a href="#bintro">Introduction</a>
+<li><a href="#beg">Example</a>
+<li><a href="#bAlgorithm">Algorithm</a>
+<li><a href="#bprogram">Program for binary search</a>
+<li><a href="#bstructureprogram">Structure inside Program</a>
+<li><a href="#btime">Time Complexity</a>
+<br><br>
+<a href="#home">Go back to home page</a>
+</ul>
+
+
+
+
+<br><br><br><br><br><br><br><br>
+<h1 id="bintro" align="center"><b><u>Introduction of binary search</u></b></h1>
+  <ul>
+	<li>Binary search is an efficient searching method used to find a specific element in a sorted array or list.</li>
+	<li> In this technique, the search begins by comparing the target element with the middle element of the list.</li>
+	<li> If the target is equal to the middle element, the search is successful. 
+	<li>If the target element is greater, the search continues in the right half of the list.
+	<br> if it is smaller, the search continues in the left half.
+	<br> This process of dividing the list into halves is repeated until the element is found or the list is exhausted.</li>
+ </ul>
+<a href="#binary">Go back to home page</a>
+
+<!-- here is example link came-->
+
+<br><br><br><br><br><br><br><br>
+<h1 id="beg" align="center"><b><u>Example</u></b></h1>
+<center><img src="beample.png"  width="45%" hieght="40%"></center>
+<br><br>
+<center><a href="#binary">Go back to home page</a></center>
+
+
+
+<!-- here is program link came-->
+<br><br><br><br><br><br><br><br>
+<h1 id="bprogram" align="center"><b><u>Program for Binary Search</u></b></h1>
+<b><h2><pre>
+array=[]
+n=int(input("Enter a size of value:"))
+for i in range(n):
+	array.append(int(input("Enter a number:")))
+print("Unsorted array is ",array)
+
+array.sort()
+print("Sorted array is ",array)
+
+key=int(input("Enter a number to search a element :"))
+
+low=0
+high=n-1
+
+while(low<=high):
+	mid=(low+high)//2
+	if (array[mid]==key) :
+		print("Element is found at ",mid+1)
+		break
+	elif (key < array[mid]) :
+		high=mid-1
+	else:
+		low=mid+1
+else:
+	print("Element is not found at given array")
+</pre></b></h2>
+
+<br>
+<a href="#binary">Go back to home page</a>
+
+
+<!-- here is structure program link came-->
+<br><br><br><br><br><br><br><br>
+<h1 id="bstructureprogram" align="center"><b><u>Structure works inside a program for binary search</u></b></h1>
+<pre>
+Python 3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)] on win32
+Enter "help" below or click "Help" above for more information.
+
+============ RESTART: D:\sivaraj\prasentation\binary search steps.py ===========
+                                         BINARY SEARCH                                        
+Enter a size of value:8
+Enter a number:7
+Enter a number:6
+Enter a number:5
+Enter a number:4
+Enter a number:3
+Enter a number:2
+Enter a number:1
+Enter a number:0
+Given array is  [7, 6, 5, 4, 3, 2, 1, 0]
+Sorted array is  [0, 1, 2, 3, 4, 5, 6, 7]
+Enter a number to search a element :5
+
+Begining low value is  0 
+Begining high value is  7
+0 1 2 3 4 5 6 7 
+Mid value is : 3
+
+Mid value  3  is not equal to search element 5
+check if the mid value is greater than or smaller than mid value 
+mid value is smaller than search element
+So,change low value from  0 to 4
+
+New low value is  4 
+ New high value is  7
+4 5 6 7 
+Mid value is : 5
+
+Mid value  5  is equal to search element 5
+
+Element is found at postion is  6
+</pre>
+
+<br>
+<a href="#binary">Go back to home page</a>
+
+
+<!-- here is Algorithm link came-->
+<br><br><br><br><br><br><br><br>
+<h1 id="bAlgorithm" align="center"><b><u>Algorithm</u></b></h1>
+<h3>Steps:</h3>
+<ol>
+    <li><p><strong>Start</strong></p>
+
+   <li> <p>
+        Take a sorted array and the element to be searched (<strong>key</strong>).
+    </p>
+
+    <li><p>
+        Set <strong>low = 0</strong> and <strong>high = n - 1</strong> (where <strong>n</strong> is the number of elements).
+    </p>
+
+    <li><p><strong>While</strong> low <= high, do the following:</p>
+
+    <ul>
+        <li>Find <strong>mid = (low + high) / 2</strong>.</li>
+        <li>If <strong>array[mid] == key</strong>, then element is found and stop.</li>
+        <li>If <strong>key < array[mid]</strong>, set <strong>high = mid - 1</strong>.</li>
+        <li>If <strong>key > array[mid]</strong>, set <strong>low = mid + 1</strong>.</li>
+    </ul>
+
+    <li><p>
+        If <strong>low > high</strong>, then the element is not found.
+    </p>
+
+    <li><p><strong>Stop</strong></p>
+</ol>
+
+<br>
+<a href="#binary">Go back to home page</a>
+
+
+
+
+
+<!-- here is Time Complexity link came-->
+
+<br><br><br><br><br><br><br><br>
+<h1 id="btime" align="center"><b><u>Time Complexity</u></b></h1>
+<ul>
+<li> In the binary search algorithm, we see that with each comparison, the size of the segment where search has to be made is reduced to half.</li>
+<li>This means that time complexity for Binary Search is: <b>O( log<sub>2</sub>n)</b></li>
+<li>Best case:<b>O(1)</b></li>
+<li>Average case:<b>O(log<sub>2</sub>n)</b></li>
+<li>Worst case:<b>O(log<sub>2</sub>n)</b></li>
+</ul>
+<br>
+<a href="#binary">Go back to home page</a>
+
+
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+<h1 id="differ">Difference between linear search and binary search</h1>
+
+<table align="center" border="3">
+<tr><th><b>Feature</th>		 	<th>Linear Search</th>			<th>Binary Search</b></th></tr>
+<tr><td>Data Requirement</td>		<td>Works on unsorted or sorted data.</td>		<td>Requires data to be sorted.</td></tr>
+<tr><td>Approach</td>		<td>Sequential(element by element).</td>		<td>Divide and conquer (halves the search space).</td></tr>
+<tr><td>Time Complexity</td>		<td>O(n) (linear).</td>			<td>O(log n) (logarithmic).</td></tr>
+<tr><td>Performance</td>		<td>Slower for large datasets.</td>		<td>Much faster for large datasets.</td></tr>
+<tr><td>Implementation</td>		<td>Simple and easy.</td>			<td>Slightly more complex.</td></tr>
+</table>
+<br>
+<a href="#home">Go back to home page</a>
+<br><br><br><br><br><br><br><br><br>
+<footer>
+
+<p><b>Project Title:</b> Searching Techniques in Data Structures</p>
+<p><b>Created by:</b> Sivaraj.M</p>
+<p><b>Course:</b> B.sc.Computer Science (1st year)</p>
+<p><b>Year:</b> 2026</p>
+
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,207 @@
+1.Save file name : index.html
+
+
+<html>
+
+<head>
+ 
+   <title>Flower Gallery</title>
+
+</head>
+
+<body>
+
+   
+ <h1 align="center">List of Flowers</h1>
+  
+  <p>Click on a flower name to learn more about it:</p>
+
+  
+  <ul>
+    
+    <li><a href="rose.html">Rose</a></li>
+   
+     <li><a href="lotus.html">Lotus</a></li>
+   
+      <li><a href="sunflower.html">Sunflower</a></li>
+   
+       <li><a href="lily.html">Lily</a></li>
+     
+        <li><a href="tulip.html">Tulip</a></li>
+    
+  </ul>
+
+
+</body>
+
+</html>
+
+
+
+
+2.Save file name : rose.html
+
+
+<html>
+
+<head>
+ 
+   <title>Flower Gallery</title>
+
+</head>
+
+<body>
+
+   
+ <h1 align="center">List of Flowers</h1>
+  
+  <p>Click on a flower name to learn more about it:</p>
+
+  
+  <ul>
+    
+    <li><a href="rose.html">Rose</a></li>
+   
+     <li><a href="lotus.html">Lotus</a></li>
+   
+      <li><a href="sunflower.html">Sunflower</a></li>
+   
+       <li><a href="lily.html">Lily</a></li>
+     
+        <li><a href="tulip.html">Tulip</a></li>
+    
+  </ul>
+
+
+</body>
+
+</html>
+
+
+
+
+3.Save file name : lotus.html
+
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <title>Lotus</title>
+</head>
+
+<body>
+   
+ <h1>Lotus</h1>
+    
+<img src="lotus.jpg" alt="Lotus flower" width="300">
+ 
+   <h3>Description</h3>
+ 
+   <p>The lotus (Nelumbo nucifera) is a sacred, perennial aquatic plant native to Asia, known as India's national flower. It thrives in shallow, murky, or muddy waters, with large, fragrant, white or pink flowers that rise up to 6 feet above the water on thick, air-filled stems. Its large, glossy green, peltate leaves often float, while the entire plant—including rhizomes and seeds—is edible. </p>
+  
+   <hr>
+  
+   <a href="index.html">Back to List</a>
+
+</body>
+
+</html>
+
+
+
+
+4.Save file name : sunflower.html
+
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <title>Sunflower</title>
+</head>
+
+<body>
+   
+ <h1>Sunflower</h1>
+    
+<img src="sunflower.jpg" alt="Sunflower flower" width="300">
+ 
+   <h3>Description</h3>
+ 
+   <p> Sunflower speciality refers to its unique traits like heliotropism (young flowers tracking the sun), its value as a nutrient-rich oilseed (for snacks, cooking oil, biofuel), its diverse uses in food and medicine, and its symbolism in various cultures, with Ukraine being a top producer. They are versatile plants known for edible seeds, oil, and ornamental appeal, supporting ecosystems and even aiding in soil remediation.  </p>
+	<p>The common sunflower (Helianthus annuus) is a fast-growing, tall annual herb (3–15 ft) known for its large,,, yellow-petaled, heliotropic flower heads that track the sun. Native to North America, it has a thick, hairy stem, rough leaves, and a central disc of brown or yellow flowers that produce edible, nutrient-rich seeds. </p>  
+ <hr>
+  
+   <a href="index.html">Back to List</a>
+
+</body>
+
+</html>
+
+
+
+
+5.Save file name : lily.html
+
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <title>Lily</title>
+
+</head>
+
+<body>
+
+   
+ <h1>Lily</h1>
+  
+  
+    <img src="lily.jpg" alt="A beautiful Lily" width="300">
+
+
+      <h3>Description</h3>
+  
+      <p>Lilies (genus Lilium) are tall,, bulb-forming perennial plants known for large, showy, fragrant, trumpet-shaped flowers featuring six petals (tepals) and, often, prominent spots. They range from 1 to 6 feet tall, featuring narrow, lance-shaped leaves arranged on erect, unbranched stems. Blooming in summer, they come in diverse colors including white, yellow, pink, red, and orange. </p>
+
+ 
+      <hr>
+
+    <a href="index.html">Back to List</a>
+
+</body>
+</html>
+
+
+
+6.Save file name : tulip.html
+
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Tulip</title>
+
+</head>
+
+<body>
+  
+ <h1>Tulip</h1>
+    
+    <img src="tulip.jpg" alt="A beautiful Tulip Flower" width="300">
+
+      <h3>Description</h3>
+  
+      <p>  Tulips are popular, early spring-blooming perennials (genus Tulipa) in the lily family, characterized by cup-shaped, vibrant, single or double flowers atop thick, green stems with fleshy leaves. Originating in Central Asia, they grow from bulbs, feature 6 petals/sepals (tepals), and thrive in sunny, well-drained soil.  </p>
+
+      <hr>
+
+    <a href="index.html">Back to List</a>
+
+</body>
+
+</html>

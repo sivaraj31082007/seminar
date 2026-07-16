@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Quiz</title>
+</head>
+<body>
+
+    <h2>Basic Quiz</h2>
+
+    <form>
+        <p>
+            <b>1. What is the color of the sky?</b><br>
+            <input type="radio" name="sky" value="blue"> Blue<br>
+            <input type="radio" name="sky" value="red"> Red
+        </p>
+
+        <p>
+            <b>2. 2 + 2 = ?</b><br>
+            <input type="radio" name="math" value="3"> 3<br>
+            <input type="radio" name="math" value="4"> 4
+        </p>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Clear">
+    </form>
+
+</body>
+</html>
+

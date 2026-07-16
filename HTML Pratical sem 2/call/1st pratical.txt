@@ -1,0 +1,46 @@
+<html>
+<head>
+	<title>My First HTML Website</title>
+</head>
+
+<body>
+	<h1 id="top" align="center">Welcome to My website</h1>
+		<hr>
+	<h3>Navigation Menu</h3>
+<ul>
+	<li>
+		<a href ="#about">About This site</a>
+	</li>
+	<li>
+		<a href ="#gallery">Image gallery</a>
+	</li>
+	<li>
+		<a href ="#contact">Contact information</a>
+	</li>
+</ul>
+
+		<hr>
+	<h2 id="about"> About This site</h2>
+	<p>This page ...</p>
+		<img src="1st pratical 1.jpg"alt="A sample image for the website" width="400" height="300">
+
+	<p><i>Fig1:A descriptive img..</i></p>
+	<br><br>
+
+	<h2 id="gallery"> Image Gallery </h2>
+	<p> below is another eg</p>
+	<img src="1st pratical 2.jpg" alt="nature" width="400" border="2">
+	
+	<br><br><br><br><br><br><br>
+
+	<h2 id="contact">Contact information</h2>
+		<p>Email:student@example.com</p>
+		<p>Location:Computer science lab</p>
+
+			<hr>
+<p align="center">
+<a href="#top">
+click here to go back to the top of the page</a>
+</p>
+</body>
+</html>

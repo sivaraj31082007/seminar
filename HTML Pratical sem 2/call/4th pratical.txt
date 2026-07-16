@@ -1,0 +1,68 @@
+1.save file name:main.html
+
+<html>
+<head>
+	<title> car information frameset </title>
+</head>
+<frameset cols="30%,70%">
+	<frame src="list.html" name="leftframe">
+	<frame src="description.html" name="rightframe">
+</frameset>	
+</html>
+
+2.save file name: list.html
+
+<html>
+<head>
+	<title> car List </title>
+</head>
+<body bgcolor="f0f0f0">
+<h3>Select a car</h3>
+
+<ul>
+	<li><a href="description.html#tesla" target="rightframe">Tesla Model S</a></li>
+	<li><a href="description.html#bmw" target="rightframe">BMW M4</a></li>
+	<li><a href="description.html#audi" target="rightframe">Audi R8</a></li>
+	<li><a href="description.html#ford" target="rightframe">Ford Mustang</a></li>
+	<li><a href="description.html#ferrari" target="rightframe">Ferrari</a></li>
+</ul>
+</body>
+</html>
+
+
+3.save file name: description.html
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Car Descriptions</title>
+</head>
+<body>
+
+    <h2 id="tesla">Tesla Model S</h2>
+    <p>The Tesla Model S is an all-electric luxury sedan known for its long range and high performance.</p>
+    <img src="Tesla.jpg" width="75%">
+    <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+    <h2 id="bmw">BMW M4</h2>
+    <p>The BMW M4 is a high-performance version of the BMW 4 Series, featuring powerful engines and sport-tuned handling.</p>
+    <img src="bmw.jpg" width="75%">
+   <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+    <h2 id="audi">Audi R8</h2>
+    <p>The Audi R8 is a mid-engine sports car that uses Audi's trademark quattro permanent all-wheel drive system.</p>
+    <img src="audi.jpg" width="75%">
+    <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+    <h2 id="ford">Ford Mustang</h2>
+    <p>The Ford Mustang is an American "pony car" icon known for its powerful V8 engine options and classic styling.</p>
+    <img src="ford.jpg" width="75%">
+     <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+    <h2 id="ferrari">Ferrari F8</h2>
+    <p>The Ferrari F8 Tributo is a mid-engine sports car produced by the Italian automobile manufacturer Ferrari.</p>
+    <img src="ferrari.jpg" width="75%">
+    <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+</body>
+</html>
+

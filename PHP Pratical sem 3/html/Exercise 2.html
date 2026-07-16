@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Exercise 2 Code</title>
+
+    <style>
+        body{
+            background:#0f172a;
+            color:#e2e8f0;
+            font-family:Consolas, monospace;
+            padding:30px;
+        }
+
+        h1,h2{
+            text-align:center;
+            color:#38bdf8;
+        }
+
+        pre{
+            background:#1e293b;
+            padding:20px;
+            border-radius:10px;
+            overflow:auto;
+            white-space:pre-wrap;
+            user-select:none;
+            border:1px solid #334155;
+        }
+    </style>
+
+    <link  rel="stylesheet" href="excss.css" type="text/css">
+</head>
+
+<body>
+
+
+<h1>Exercise 2 - Page Redirection</h1>
+<br>
+<h2>index.html</h2>
+<br>
+<pre>
+&lt;html&gt;
+&lt;body&gt;
+
+&lt;form action="message.php" method="POST"&gt;
+
+&lt;h2&gt;Click Here&lt;/h2&gt;
+
+&lt;input type="submit" name="submit" value="Open"&gt;
+
+&lt;/form&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+</pre>
+
+<br><br><br><br>
+
+<h2>message.php</h2>
+
+<br>
+
+<pre>
+&lt;?php
+
+if(isset($_POST["submit"]))
+{
+    echo "&lt;h1&gt;Redirect Successful&lt;/h1&gt;";
+    echo "&lt;h2&gt;Hello World!&lt;/h2&gt;";
+}
+
+?&gt;
+</pre>
+
+<script>
+document.addEventListener('contextmenu', e => e.preventDefault());
+document.addEventListener('copy', e => e.preventDefault());
+document.addEventListener('selectstart', e => e.preventDefault());
+document.addEventListener('keydown', function(e){
+    if((e.ctrlKey || e.metaKey) && ['c','u','s','a'].includes(e.key.toLowerCase())){
+        e.preventDefault();
+    }
+    if(e.key === "F12"){
+        e.preventDefault();
+    }
+});
+</script>
+
+</body>
+</html>
